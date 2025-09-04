@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CV de Mohamed Abdelmalek Chrayet - Ingénieur en Génie Mécatronique spécialisé en robotique, IA et automatisation">
+  <meta name="keywords" content="ingénieur mécatronique, robotique, drones autonomes, intelligence artificielle, automatisation industrielle">
+  <title>Mohamed Abdelmalek Chrayet - Ingénieur Mécatronique</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --primary-color: #2563eb;
+      --primary-dark: #1d4ed8;
+      --secondary-color: #64748b;
+      --accent-color: #0ea5e9;
+      --success-color: #10b981;
+      --background-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      --card-background: rgba(255, 255, 255, 0.95);
+      --text-primary: #1e293b;
+      --text-secondary: #475569;
+      --shadow-light: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+      --shadow-medium: 0 10px 25px -3px rgba(0, 0, 0, 0.1);
+      --shadow-heavy: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+      --border-radius: 12px;
+      --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--background-gradient);
+      color: var(--text-primary);
+      line-height: 1.7;
+      overflow-x: hidden;
+      font-size: 16px;
+    }
+
+    /* Animations */
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(40px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes slideInLeft {
+      from {
+        opacity: 0;
+        transform: translateX(-50px);
+      }
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    @keyframes glow {
+      0%, 100% {
+        box-shadow: var(--shadow-medium);
+      }
+      50% {
+        box-shadow: 0 15px 40px -5px rgba(37, 99, 235, 0.3);
+      }
+    }
+
+    @keyframes float {
+      0%, 100% {
+        transform: translateY(0px);
+      }
+      50% {
+        transform: translateY(-15px);
+      }
+    }
+
+    @keyframes pulse {
+      0%, 100% {
+        transform: scale(1);
+      }
+      50% {
+        transform: scale(1.02);
+      }
+    }
+
+    /* Header */
+    header {
+      background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+      color: white;
+      text-align: center;
+      padding: 4rem 2rem;
+      position: relative;
+      overflow: hidden;
+      animation: slideInLeft 1s ease-out;
+    }
+
+    header::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+      animation: float 8s ease-in-out infinite;
+      pointer-events: none;
+    }
+
+    .header-content {
+      position: relative;
+      z-index: 2;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+      background: linear-gradient(135deg, #60a5fa, #3b82f6);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      animation: fadeInUp 1.2s ease-out 0.3s both;
+    }
+
+    .subtitle {
+      font-size: 1.25rem;
+      font-weight: 400;
+      color: #e2e8f0;
+      margin-bottom: 1.5rem;
+      animation: fadeInUp 1.2s ease-out 0.6s both;
+    }
+
+    .contact-info {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+      animation: fadeInUp 1.2s ease-out 0.9s both;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.5rem 1rem;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 50px;
+      transition: var(--transition);
+      backdrop-filter: blur(10px);
+    }
+
+    .contact-item:hover {
+      background: rgba(255, 255, 255, 0.2);
+      transform: translateY(-2px);
+    }
+
+    .contact-item a {
+      color: #e2e8f0;
+      text-decoration: none;
+      transition: var(--transition);
+    }
+
+    .contact-item a:hover {
+      color: #60a5fa;
+    }
+
+    /* Main content */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+
+    section {
+      margin: 3rem auto;
+      padding: 2.5rem;
+      background: var(--card-background);
+      border-radius: var(--border-radius);
+      box-shadow: var(--shadow-medium);
+      animation: fadeInUp 0.8s ease-out both;
+      transition: var(--transition);
+      backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      position: relative;
+    }
+
+    section::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--primary-color), var(--accent-color));
+      border-radius: var(--border-radius) var(--border-radius) 0 0;
+    }
+
+    section:nth-child(2) { animation-delay: 0.2s; }
+    section:nth-child(3) { animation-delay: 0.4s; }
+    section:nth-child(4) { animation-delay: 0.6s; }
+    section:nth-child(5) { animation-delay: 0.8s; }
+    section:nth-child(6) { animation-delay: 1.0s; }
+
+    section:hover {
+      transform: translateY(-8px);
+      box-shadow: var(--shadow-heavy);
+    }
+
+    h2 {
+      color: var(--text-primary);
+      font-size: 1.875rem;
+      font-weight: 700;
+      margin-bottom: 2rem;
+      position: relative;
+      padding-bottom: 1rem;
+    }
+
+    h2::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 60px;
+      height: 3px;
+      background: linear-gradient(90deg, var(--primary-color), var(--accent-color));
+      border-radius: 2px;
+    }
+
+    /* Profile section */
+    .profile-text {
+      font-size: 1.125rem;
+      line-height: 1.8;
+      color: var(--text-secondary);
+      text-align: justify;
+    }
+
+    .profile-text strong {
+      color: var(--primary-color);
+      font-weight: 600;
+    }
+
+    /* Skills section */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+
+    .skill-category {
+      background: linear-gradient(135deg, #f8fafc, #f1f5f9);
+      padding: 1.5rem;
+      border-radius: var(--border-radius);
+      border-left: 4px solid var(--primary-color);
+      transition: var(--transition);
+    }
+
+    .skill-category:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-light);
+    }
+
+    .skill-category h3 {
+      color: var(--text-primary);
+      font-size: 1.125rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .skill-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .skill-tag {
+      background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+      color: white;
+      padding: 0.5rem 1rem;
+      border-radius: 20px;
+      font-size: 0.875rem;
+      font-weight: 500;
+      transition: var(--transition);
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .skill-tag::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+      transition: left 0.5s ease;
+    }
+
+    .skill-tag:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(37, 99, 235, 0.4);
+    }
+
+    .skill-tag:hover::before {
+      left: 100%;
+    }
+
+    /* Projects section */
+    .projects-grid {
+      display: grid;
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+
+    .project-item {
+      background: linear-gradient(135deg, rgba(37, 99, 235, 0.05), rgba(14, 165, 233, 0.02));
+      padding: 2rem;
+      border-radius: var(--border-radius);
+      border-left: 4px solid var(--primary-color);
+      transition: var(--transition);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .project-item::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(37, 99, 235, 0.05), transparent);
+      transition: left 0.6s ease;
+    }
+
+    .project-item:hover {
+      transform: translateX(8px);
+      border-left-width: 6px;
+      box-shadow: var(--shadow-light);
+    }
+
+    .project-item:hover::before {
+      left: 100%;
+    }
+
+    .project-title {
+      color: var(--text-primary);
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .project-date {
+      color: var(--text-secondary);
+      font-size: 0.875rem;
+      font-weight: 500;
+      background: rgba(37, 99, 235, 0.1);
+      padding: 0.25rem 0.75rem;
+      border-radius: 15px;
+    }
+
+    .project-description {
+      color: var(--text-secondary);
+      margin-bottom: 1rem;
+      line-height: 1.6;
+    }
+
+    .project-keywords {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .keyword-tag {
+      background: rgba(16, 185, 129, 0.1);
+      color: var(--success-color);
+      padding: 0.25rem 0.75rem;
+      border-radius: 12px;
+      font-size: 0.75rem;
+      font-weight: 500;
+      border: 1px solid rgba(16, 185, 129, 0.2);
+    }
+
+    /* Timeline styles */
+    .timeline {
+      position: relative;
+      padding-left: 2rem;
+    }
+
+    .timeline::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 2px;
+      background: linear-gradient(180deg, var(--primary-color), var(--accent-color));
+    }
+
+    .timeline-item {
+      position: relative;
+      margin-bottom: 2rem;
+      padding-left: 2rem;
+    }
+
+    .timeline-item::before {
+      content: '';
+      position: absolute;
+      left: -0.5rem;
+      top: 0.5rem;
+      width: 1rem;
+      height: 1rem;
+      background: var(--primary-color);
+      border-radius: 50%;
+      border: 3px solid white;
+      box-shadow: var(--shadow-light);
+    }
+
+    .timeline-content {
+      background: rgba(248, 250, 252, 0.8);
+      padding: 1.5rem;
+      border-radius: var(--border-radius);
+      border: 1px solid rgba(226, 232, 240, 0.5);
+    }
+
+    .timeline-title {
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 0.5rem;
+    }
+
+    .timeline-subtitle {
+      color: var(--text-secondary);
+      font-size: 0.875rem;
+      margin-bottom: 1rem;
+    }
+
+    /* Languages section */
+    .languages-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    .language-item {
+      background: linear-gradient(135deg, #f8fafc, #f1f5f9);
+      padding: 1.5rem;
+      border-radius: var(--border-radius);
+      text-align: center;
+      transition: var(--transition);
+    }
+
+    .language-item:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-light);
+    }
+
+    .language-name {
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 0.5rem;
+    }
+
+    .language-level {
+      color: var(--text-secondary);
+      font-size: 0.875rem;
+    }
+
+    /* Footer */
+    footer {
+      background: linear-gradient(135deg, #1e293b, #334155);
+      color: white;
+      text-align: center;
+      padding: 3rem 2rem;
+      margin-top: 4rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    footer::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, var(--primary-color), var(--accent-color));
+    }
+
+    .footer-content {
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .footer-text {
+      font-size: 1.125rem;
+      margin-bottom: 1rem;
+      opacity: 0.9;
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      margin-bottom: 2rem;
+    }
+
+    .footer-link {
+      color: #e2e8f0;
+      text-decoration: none;
+      padding: 0.5rem 1rem;
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.1);
+      transition: var(--transition);
+      backdrop-filter: blur(10px);
+    }
+
+    .footer-link:hover {
+      background: rgba(255, 255, 255, 0.2);
+      transform: translateY(-2px);
+    }
+
+    /* Floating particles */
+    .particle {
+      position: fixed;
+      background: rgba(37, 99, 235, 0.3);
+      border-radius: 50%;
+      pointer-events: none;
+      z-index: -1;
+      animation: float 8s ease-in-out infinite;
+    }
+
+    .particle:nth-child(1) { width: 8px; height: 8px; top: 20%; left: 10%; animation-delay: 0s; }
+    .particle:nth-child(2) { width: 12px; height: 12px; top: 60%; left: 80%; animation-delay: 2s; }
+    .particle:nth-child(3) { width: 6px; height: 6px; top: 40%; left: 70%; animation-delay: 4s; }
+    .particle:nth-child(4) { width: 10px; height: 10px; top: 80%; left: 20%; animation-delay: 1s; }
+    .particle:nth-child(5) { width: 4px; height: 4px; top: 30%; left: 90%; animation-delay: 3s; }
+
+    /* Responsive design */
+    @media (max-width: 768px) {
+      .container {
+        padding: 0 1rem;
+      }
+      
+      section {
+        margin: 2rem auto;
+        padding: 1.5rem;
+      }
+      
+      header h1 {
+        font-size: 2rem;
+      }
+      
+      .contact-info {
+        flex-direction: column;
+        gap: 0.5rem;
+      }
+      
+      .skills-grid {
+        grid-template-columns: 1fr;
+      }
+      
+      .project-title {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+      }
+      
+      .languages-grid {
+        grid-template-columns: 1fr;
+      }
+      
+      .footer-links {
+        flex-direction: column;
+        gap: 1rem;
+      }
+    }
+
+    /* Print styles */
+    @media print {
+      body {
+        background: white;
+        color: black;
+        font-size: 12pt;
+      }
+      
+      header {
+        background: #2563eb !important;
+        -webkit-print-color-adjust: exact;
+        color-adjust: exact;
+      }
+      
+      section {
+        page-break-inside: avoid;
+        background: white;
+        box-shadow: none;
+      }
+      
+      .particle {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<!-- Floating particles -->
+<div class="particle"></div>
+<div class="particle"></div>
+<div class="particle"></div>
+<div class="particle"></div>
+<div class="particle"></div>
+
+<header>
+  <div class="header-content">
+    <h1>Mohamed Abdelmalek Chrayet</h1>
+    <p class="subtitle">Ingénieur en Génie Mécatronique</p>
+    <div class="contact-info">
+      <div class="contact-item">
+        <span>📞</span>
+        <span>+216 27 910 838</span>
+      </div>
+      <div class="contact-item">
+        <span>📧</span>
+        <a href="mailto:abdelmelekchrayet@gmail.com">abdelmelekchrayet@gmail.com</a>
+      </div>
+      <div class="contact-item">
+        <span>🌐</span>
+        <a href="https://www.linkedin.com/in/chrayet-abdelmelek-b2831829b" target="_blank">LinkedIn</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="container">
+  <section>
+    <h2>Profil</h2>
+    <p class="profile-text">
+      Ingénieur en mécatronique récemment diplômé, passionné par la <strong>robotique avancée</strong>, 
+      les <strong>systèmes embarqués intelligents</strong> et l'<strong>intelligence artificielle appliquée</strong>. 
+      Doté de solides compétences en programmation multi-langage, modélisation 3D et prototypage rapide, 
+      je cherche à contribuer à des projets innovants dans l'industrie 4.0 ou la recherche appliquée.
+    </p>
+  </section>
+
+  <section>
+    <h2>Compétences Techniques</h2>
+    <div class="skills-grid">
+      <div class="skill-category">
+        <h3>🚀 Langages de programmation</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">Python</span>
+          <span class="skill-tag">C/C++</span>
+          <span class="skill-tag">C embarqué</span>
+          <span class="skill-tag">Assembleur</span>
+          <span class="skill-tag">VHDL</span>
+        </div>
+      </div>
+      
+      <div class="skill-category">
+        <h3>🐍 Frameworks Python</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">PyQt5</span>
+          <span class="skill-tag">TensorFlow</span>
+          <span class="skill-tag">Scikit-learn</span>
+          <span class="skill-tag">Pandas</span>
+          <span class="skill-tag">MAVSDK</span>
+          <span class="skill-tag">Olympe SDK</span>
+        </div>
+      </div>
+      
+      <div class="skill-category">
+        <h3>🔗 Protocoles de communication</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">HTTP/MQTT</span>
+          <span class="skill-tag">SPI/I2C</span>
+          <span class="skill-tag">UART</span>
+          <span class="skill-tag">CAN</span>
+        </div>
+      </div>
+      
+      <div class="skill-category">
+        <h3>🖥️ Systèmes d'exploitation</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">Linux Ubuntu</span>
+          <span class="skill-tag">Linux embarqué</span>
+          <span class="skill-tag">ROS</span>
+          <span class="skill-tag">FreeRTOS</span>
+          <span class="skill-tag">Windows</span>
+        </div>
+      </div>
+      
+      <div class="skill-category">
+        <h3>🛠️ Outils de développement</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">STM32CubeIDE</span>
+          <span class="skill-tag">VS Code</span>
+          <span class="skill-tag">TIA Portal</span>
+          <span class="skill-tag">Git/GitHub</span>
+        </div>
+      </div>
+      
+      <div class="skill-category">
+        <h3>🎯 Domaines d'expertise</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">Robotique</span>
+          <span class="skill-tag">IA/Vision</span>
+          <span class="skill-tag">Automatisation</span>
+          <span class="skill-tag">Drones autonomes</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Projets Majeurs</h2>
+    <div class="projects-grid">
+      <div class="project-item">
+        <div class="project-title">
+          <span>Systèmes de drones autonomes</span>
+          <span class="project-date">02/2025 - 07/2025</span>
+        </div>
+        <div class="project-description">
+          Développement d'algorithmes de missions autonomes (couverture en grille, contrôle vocal, vérification pré-vol) 
+          testés sur Parrot Anafi AI. Architecture de contrôle distribuée pour flotte multi-drones avec interface PyQt5. 
+          Validation complète : simulateurs Sphinx/Gazebo puis tests réels.
+        </div>
+        <div class="project-keywords">
+          <span class="keyword-tag">Drones autonomes</span>
+          <span class="keyword-tag">PyQt5</span>
+          <span class="keyword-tag">MAVSDK</span>
+          <span class="keyword-tag">Olympe SDK</span>
+          <span class="keyword-tag">Linux embarqué</span>
+        </div>
+      </div>
+      
+      <div class="project-item">
+        <div class="project-title">
+          <span>IA médicale - Détection Alzheimer</span>
+          <span class="project-date">02/2024 - 05/2024</span>
+        </div>
+        <div class="project-description">
+          Détection de symptômes Alzheimer par apprentissage profond sur images IRM avec modèles VGG19 et DenseNet169. 
+          Application Desktop avec interface Tkinter pour utilisation clinique.
+        </div>
+        <div class="project-keywords">
+          <span class="keyword-tag">TensorFlow</span>
+          <span class="keyword-tag">Vision par ordinateur</span>
+          <span class="keyword-tag">Traitement d'images médicales</span>
+          <span class="keyword-tag">Tkinter</span>
+        </div>
+      </div>
+      
+      <div class="project-item">
+        <div class="project-title">
+          <span>Automatisation - Station Festo MPS 500</span>
+          <span class="project-date">02/2024 - 05/2024</span>
+        </div>
+        <div class="project-description">
+          Programmation d'automate Siemens avec GRAFCET optimisés sur TIA Portal. 
+          Analyse complète des composants, élaboration des séquences de contrôle et validation système.
+        </div>
+        <div class="project-keywords">
+    </div>
+  </section>
+
+  <section>
+    <h2>Formation</h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-content">
+          <div class="timeline-title">École Nationale d'Ingénieurs de Carthage</div>
+          <div class="timeline-subtitle">2022 - 2025 | Cycle d'ingénieur en Mécatronique</div>
+          <p>Formation spécialisée en systèmes mécatroniques, robotique et automatisation industrielle</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-content">
+          <div class="timeline-title">Institut Supérieur des Sciences Appliquées et de Technologie</div>
+          <div class="timeline-subtitle">2018 - 2022 | Cycle préparatoire Mathématiques-Physique</div>
+          <p>Formation en sciences fondamentales avec spécialisation technique</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Expérience Professionnelle</h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-content">
+          <div class="timeline-title">Stage PFE - Farness (B2G company)</div>
+          <div class="timeline-subtitle">02/2025 - 07/2025 | Développement d'algorithmes pour drones autonomes</div>
+          <p>Conception et implémentation de solutions robotiques avancées pour systèmes de drones</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-content">
+          <div class="timeline-title">Stage Ingénieur - Graphika Imprimerie</div>
+          <div class="timeline-subtitle">Juillet 2024 | Application AMDEC système Codimag Viva 340</div>
+          <p>Analyse de fiabilité et optimisation de processus industriels</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-content">
+          <div class="timeline-title">Stage Initialisation - RAI</div>
+          <div class="timeline-subtitle">Août 2023 | Relais et automatismes industriels</div>
+          <p>Conception mécanique et développement de systèmes de contrôle</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Compétences Linguistiques</h2>
+    <div class="languages-grid">
+      <div class="language-item">
+        <div class="language-name">🇹🇳 Arabe</div>
+        <div class="language-name">🇫🇷 Français</div>
+        <div class="language-name">🇬🇧 Anglais</div>
+
