@@ -647,8 +647,44 @@
         <span>🌐</span>
         <a href="https://www.linkedin.com/in/chrayet-abdelmelek-b2831829b" target="_blank">LinkedIn</a>
       </div>
+      <div class="contact-item">
+        <span>💻</span>
+        <a href="https://github.com/mohamedabdelmalekchrayet" target="_blank">GitHub</a>
+      </div>
     </div>
   </div>
+  
+  <style>
+    .header-content {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    
+    .contact-info {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-top: 10px;
+    }
+    
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      white-space: nowrap;
+    }
+    
+    .contact-item a {
+      color: inherit;
+      text-decoration: none;
+    }
+    
+    .contact-item a:hover {
+      text-decoration: underline;
+    }
+  </style>
 </header>
 
 <div class="container">
@@ -669,7 +705,7 @@
         <h3>🚀 Langages de programmation</h3>
         <div class="skill-tags">
           <span class="skill-tag">Python</span>
-          <span class="skill-tag">C/C++</span>
+          <span class="skill-tag">C</span>
           <span class="skill-tag">C embarqué</span>
           <span class="skill-tag">Assembleur</span>
           <span class="skill-tag">VHDL</span>
@@ -680,9 +716,10 @@
         <h3>🐍 Frameworks Python</h3>
         <div class="skill-tags">
           <span class="skill-tag">PyQt5</span>
+          <span class="skill-tag">Tkinter</span>
+          <span class="skill-tag">Pygame</span>
           <span class="skill-tag">TensorFlow</span>
           <span class="skill-tag">Scikit-learn</span>
-          <span class="skill-tag">Pandas</span>
           <span class="skill-tag">MAVSDK</span>
           <span class="skill-tag">Olympe SDK</span>
         </div>
@@ -691,10 +728,20 @@
       <div class="skill-category">
         <h3>🔗 Protocoles de communication</h3>
         <div class="skill-tags">
-          <span class="skill-tag">HTTP/MQTT</span>
-          <span class="skill-tag">SPI/I2C</span>
+          <span class="skill-tag">HTTP</span>
+          <span class="skill-tag">MQTT</span>
+          <span class="skill-tag">SPI</span>
+          <span class="skill-tag">I2C</span>
           <span class="skill-tag">UART</span>
-          <span class="skill-tag">CAN</span>
+        </div>
+      </div>
+      
+      <div class="skill-category">
+        <h3>📄 Formats de données</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">JSON</span>
+          <span class="skill-tag">XML</span>
+          <span class="skill-tag">HTML</span>
         </div>
       </div>
       
@@ -702,30 +749,49 @@
         <h3>🖥️ Systèmes d'exploitation</h3>
         <div class="skill-tags">
           <span class="skill-tag">Linux Ubuntu</span>
-          <span class="skill-tag">Linux embarqué</span>
-          <span class="skill-tag">ROS</span>
+          <span class="skill-tag">ROS2</span>
           <span class="skill-tag">FreeRTOS</span>
           <span class="skill-tag">Windows</span>
         </div>
       </div>
       
       <div class="skill-category">
-        <h3>🛠️ Outils de développement</h3>
+        <h3>🧪 Simulation et test</h3>
         <div class="skill-tags">
-          <span class="skill-tag">STM32CubeIDE</span>
-          <span class="skill-tag">VS Code</span>
-          <span class="skill-tag">TIA Portal</span>
-          <span class="skill-tag">Git/GitHub</span>
+          <span class="skill-tag">Sphinx</span>
+          <span class="skill-tag">Gazebo</span>
+          <span class="skill-tag">ADAMS</span>
+          <span class="skill-tag">Proteus</span>
+          <span class="skill-tag">PSIM</span>
         </div>
       </div>
       
       <div class="skill-category">
-        <h3>🎯 Domaines d'expertise</h3>
+        <h3>🎨 CAO/IAO</h3>
         <div class="skill-tags">
-          <span class="skill-tag">Robotique</span>
-          <span class="skill-tag">IA/Vision</span>
-          <span class="skill-tag">Automatisation</span>
-          <span class="skill-tag">Drones autonomes</span>
+          <span class="skill-tag">CATIA</span>
+          <span class="skill-tag">SolidWorks</span>
+          <span class="skill-tag">AutoCAD</span>
+          <span class="skill-tag">Matlab</span>
+        </div>
+      </div>
+      
+      <div class="skill-category">
+        <h3>🛠️ Développement</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">STM32CubeIDE</span>
+          <span class="skill-tag">MPLAB</span>
+          <span class="skill-tag">VS Code</span>
+          <span class="skill-tag">TIA Portal</span>
+        </div>
+      </div>
+      
+      <div class="skill-category">
+        <h3>🔧 Autres outils</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">LabVIEW</span>
+          <span class="skill-tag">Postman</span>
+          <span class="skill-tag">Git/GitHub</span>
         </div>
       </div>
     </div>
@@ -734,25 +800,75 @@
   <section>
     <h2>Projets Majeurs</h2>
     <div class="projects-grid">
+    <div class="project-item">
+      <div class="project-title">
+        <span>Projet personnel – Développement de jeux vidéo avec Pygame</span>
+        <span class="project-date">07/2025 - 08/2025</span>
+      </div>
+      <div class="project-description">
+        Jeu d'évitement d'obstacles (14 niveaux) et jeu de combat aérien (5 niveaux).<br>
+        Intégration complète : gestion collisions, système de score, progression dynamique.
+      </div>
+      <div class="project-keywords">
+        <span class="keyword-tag">Python</span>
+        <span class="keyword-tag">Pygame</span>
+        <span class="keyword-tag">Programmation orientée objet</span>
+      </div>
+    </div>
+    
+    <div class="project-item">
+      <div class="project-title">
+        <span>Systèmes de drones autonomes</span>
+        <span class="project-date">02/2025 - 07/2025</span>
+      </div>
+      <div class="project-description">
+        Développement d'algorithmes de missions autonomes (couverture en grille, contrôle vocal, contrôle clavier et vérification pré-vol) 
+        testés sur un drone Parrot Anafi AI.<br> Architecture de contrôle distribuée pour flotte multi-drones avec des nodes ROS2 pour les fonctions.<br>
+        Validation complète : simulateurs Sphinx/Gazebo puis tests réels.
+      </div>
+      <div class="project-keywords">
+        <span class="keyword-tag">Drones autonomes</span>
+        <span class="keyword-tag">PyQt5</span>
+        <span class="keyword-tag">MAVSDK</span>
+        <span class="keyword-tag">Olympe SDK</span>
+        <span class="keyword-tag">Linux embarqué</span>
+      </div>
+    </div>
+    
       <div class="project-item">
         <div class="project-title">
-          <span>Systèmes de drones autonomes</span>
-          <span class="project-date">02/2025 - 07/2025</span>
+          <span>Projet personnel – Prédiction de trajets et détection de collisions</span>
+          <span class="project-date">09/2024 - 11/2024</span>
         </div>
-        <div class="project-description">
-          Développement d'algorithmes de missions autonomes (couverture en grille, contrôle vocal, vérification pré-vol) 
-          testés sur Parrot Anafi AI. Architecture de contrôle distribuée pour flotte multi-drones avec interface PyQt5. 
-          Validation complète : simulateurs Sphinx/Gazebo puis tests réels.
+        <div class="project-description"> 
+       Modèle d'intelligence artificielle pour prédiction de trajectoires navales en temps réel
+et les risques de collision via analyse de données AIS.
         </div>
         <div class="project-keywords">
-          <span class="keyword-tag">Drones autonomes</span>
-          <span class="keyword-tag">PyQt5</span>
-          <span class="keyword-tag">MAVSDK</span>
-          <span class="keyword-tag">Olympe SDK</span>
-          <span class="keyword-tag">Linux embarqué</span>
+          <span class="keyword-tag">TensorFlow</span>
+          <span class="keyword-tag">Scikit-learn</span>
+          <span class="keyword-tag">Prédiction de trajectoires</span>
+          <span class="keyword-tag">Traitement de données</span>
         </div>
-      </div>
-      
+      </div>    
+    
+      <div class="project-item">
+        <div class="project-title">
+          <span>Projet d’analyse de fiabilité</span>
+          <span class="project-date">Juillet 2024</span>
+        </div>
+        <div class="project-description">
+      Application de la méthode AMDEC sur système d'impression industriel Codimag Viva 340.<br>
+Évaluation de criticité et définition de mesures préventives d'optimisation.<br>
+        </div>
+        <div class="project-keywords">
+          <span class="keyword-tag">AMDEC</span>
+          <span class="keyword-tag">Fiabilité</span>
+          <span class="keyword-tag">Maintenance préventive</span>
+          <span class="keyword-tag">Analyse de risques</span>
+        </div>
+      </div>  
+       
       <div class="project-item">
         <div class="project-title">
           <span>IA médicale - Détection Alzheimer</span>
@@ -780,6 +896,31 @@
           Analyse complète des composants, élaboration des séquences de contrôle et validation système.
         </div>
         <div class="project-keywords">
+          <span class="keyword-tag">Automatisation</span>
+          <span class="keyword-tag">TIA Portal</span>
+          <span class="keyword-tag"> GRAFCET</span>
+          <span class="keyword-tag">Automates programmables</span>
+        </div>
+      </div>
+
+      <div class="project-item">
+        <div class="project-title">
+          <span>Projet de Réalisation d’une pince électrique</span>
+          <span class="project-date">Aout 2023</span>
+        </div>
+        <div class="project-description">
+Conception mécanique complète sur CATIA avec simulation des mouvements et contraintes.<br>
+Développement d'algorithme Arduino pour pilotage automatisé et fabrication de prototype
+fonctionnel.
+        </div>
+        <div class="project-keywords">
+          <span class="keyword-tag">CATIA</span>
+          <span class="keyword-tag">Arduino</span>
+          <span class="keyword-tag"> Simulation mécanique</span>
+          <span class="keyword-tag">Prototypage</span>
+        </div>
+      </div>      
+      
     </div>
   </section>
 
@@ -790,14 +931,12 @@
         <div class="timeline-content">
           <div class="timeline-title">École Nationale d'Ingénieurs de Carthage</div>
           <div class="timeline-subtitle">2022 - 2025 | Cycle d'ingénieur en Mécatronique</div>
-          <p>Formation spécialisée en systèmes mécatroniques, robotique et automatisation industrielle</p>
         </div>
       </div>
       <div class="timeline-item">
         <div class="timeline-content">
-          <div class="timeline-title">Institut Supérieur des Sciences Appliquées et de Technologie</div>
+          <div class="timeline-title">Institut Supérieur des Sciences Appliquées et de Technologie de Mahdiya</div>
           <div class="timeline-subtitle">2018 - 2022 | Cycle préparatoire Mathématiques-Physique</div>
-          <p>Formation en sciences fondamentales avec spécialisation technique</p>
         </div>
       </div>
     </div>
@@ -824,7 +963,7 @@
         <div class="timeline-content">
           <div class="timeline-title">Stage Initialisation - RAI</div>
           <div class="timeline-subtitle">Août 2023 | Relais et automatismes industriels</div>
-          <p>Conception mécanique et développement de systèmes de contrôle</p>
+          <p>Conception mécanique et développement de systèmes d'une pince électrique</p>
         </div>
       </div>
     </div>
@@ -837,4 +976,3 @@
         <div class="language-name">🇹🇳 Arabe</div>
         <div class="language-name">🇫🇷 Français</div>
         <div class="language-name">🇬🇧 Anglais</div>
-
